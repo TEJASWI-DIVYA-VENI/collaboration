@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Common Health Problems</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f4f4f9;
+        }
+        h1, h2 {
+            color: #2C3E50;
+        }
+        p {
+            font-size: 1.1em;
+            color: #34495E;
+            line-height: 1.6;
+        }
+        .problem-list {
+            margin: 20px 0;
+        }
+        .problem-list ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        .problem-list li {
+            background-color: #ecf0f1;
+            margin: 10px 0;
+            padding: 10px;
+            border-radius: 5px;
+        }
+        .link {
+            color: #3498db;
+            text-decoration: none;
+        }
+        .link:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Common Health Problems</h1>
+        <p>Understanding common health problems can help you take proactive steps toward better well-being.</p>
+    </header>
+
+    <section>
+        <h2>1. Heart Disease</h2>
+        <p>Heart disease is one of the leading causes of death worldwide. It refers to various conditions that affect the heart's function, such as coronary artery disease and heart failure.</p>
+        <p>For more information, visit: <a href="https://www.cdc.gov/nchs/fastats/heart-disease.htm" class="link" target="_blank">CDC Heart Disease Info</a></p>
+    </section>
+
+    <section>
+        <h2>2. Diabetes</h2>
+        <p>Diabetes is a chronic condition that affects how your body processes blood sugar (glucose). There are two main types: Type 1 and Type 2 diabetes.</p>
+        <p>Learn more: <a href="https://www.who.int/news-room/fact-sheets/detail/diabetes" class="link" target="_blank">WHO Diabetes Facts</a></p>
+    </section>
+
+    <section>
+        <h2>3. Asthma</h2>
+        <p>Asthma is a condition in which your airways become inflamed and narrow, making breathing difficult. It can be triggered by allergens, exercise, or other irritants.</p>
+        <p>More details: <a href="https://www.cdc.gov/asthma/faqs.htm" class="link" target="_blank">CDC Asthma FAQs</a></p>
+    </section>
+
+    <section class="problem-list">
+        <h2>4. Other Common Health Problems</h2>
+        <ul>
+            <li>Arthritis</li>
+            <li>Chronic Respiratory Diseases</li>
+            <li>Stroke</li>
+            <li>Obesity</li>
+            <li>Mental Health Disorders</li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Health Information - All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
